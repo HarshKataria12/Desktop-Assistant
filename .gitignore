@@ -24,7 +24,12 @@ __pycache__/
 models/
 *.gguf
 
-# Local databases
+# Local databases & Zlipper AI memory
 *.db
+*.db-*
 *.sqlite
 *.sqlite3
+backend/data/*.db
+backend/data/*.db-*
+backend/data/*.sqlite
+backend/data/*.sqlite3
